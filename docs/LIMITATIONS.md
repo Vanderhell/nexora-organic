@@ -1,0 +1,9 @@
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+
+# Limitations — nexora-organic
+
+Documented production capacity limits constrain network size. Experimental Mechanism A is excluded from production target.
+
+Historical host validation PASS; hardware PARTIAL; scientific outcome conditionally positive for a specific production mechanism.
+
+Capacities, timing, and supported parameters are configuration-specific. See the [contract](CONTRACT.md) and [research summary](RESEARCH_SUMMARY.md).
