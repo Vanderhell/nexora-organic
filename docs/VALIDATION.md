@@ -2,7 +2,7 @@
 
 # Validation — nexora-organic
 
-## Fresh packaging-session results (2026-11-30)
+## Local validation results (2026-11-30)
 
 **GCC 16.2.0 / CMake 4.4 / Ninja on Windows:** production-only build PASS; production regression test PASS (1/1), including its existing deterministic comparison and boundary assertions. Examples PASS (2/2). The two long historical campaigns (million-step profiles and ten 100,000-round seeds) remain available through the research target. That unguarded target compiled successfully with `NEXORA_BUILD_RESEARCH=ON`; it was not executed.
 
@@ -12,7 +12,7 @@
 
 ## Historical evidence
 
-Historical host validation PASS; hardware PARTIAL; scientific outcome conditionally positive for a specific production mechanism. These are retained historical results, not tests executed in this session. Hardware evidence is project-specific and does not establish universal MCU compatibility.
+Retained host records report PASS and hardware evidence is partial. A workload-specific positive result applies to one experimental mechanism. These retained records document earlier campaigns, not the current host regression. Hardware evidence is project-specific and does not establish universal MCU compatibility.
 
 ## Platform classification
 

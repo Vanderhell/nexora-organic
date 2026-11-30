@@ -36,16 +36,16 @@ As a subdirectory, link target `nexora::organic`. See [integration](docs/INTEGRA
 
 ## Memory and performance
 
-Use named campaign records only. Missing memory, code footprint and latency are NOT MEASURED. Historical retained measurements, not measurements from this packaging session. Firmware image size is not production library size. Observed maximum latency is not formal WCET.
+Use named campaign records only. Missing memory, code footprint and latency are NOT MEASURED. Figures are retained historical measurements; no new performance measurements are claimed here. Firmware image size is not production library size. Observed maximum latency is not formal WCET.
 
 ## Validation and limitations
 
-Historical host validation PASS; hardware PARTIAL; scientific outcome conditionally positive for a specific production mechanism. Historical reports, not tests executed during packaging. Fresh results are recorded separately in [validation](docs/VALIDATION.md). Documented production capacity limits constrain network size. Experimental Mechanism A is excluded from production target.
+Retained host records report PASS and hardware evidence is partial. A workload-specific positive result applies to one experimental mechanism. These retained results are historical; current host regression results are reported separately in [validation](docs/VALIDATION.md). Documented production capacity limits constrain network size. Experimental Mechanism A is excluded from production target.
 
-Research is closed; no new scientific conclusions are claimed. See [research summary](docs/RESEARCH_SUMMARY.md), [limitations](docs/LIMITATIONS.md), and [contract](docs/CONTRACT.md).
+See [research summary](docs/RESEARCH_SUMMARY.md), [limitations](docs/LIMITATIONS.md), and [contract](docs/CONTRACT.md).
 
 ## License and version
 
 **SPDX-License-Identifier:** Apache-2.0
 
-Licensed under the Apache License, Version 2.0 (`Apache-2.0`). See `LICENSE` and `NOTICE`. NEXORA is not affiliated with the Apache Software Foundation. Version 0.1.0 is initial packaging, not a mature or certified release.
+Licensed under the Apache License, Version 2.0 (`Apache-2.0`). See `LICENSE` and `NOTICE`. NEXORA is not affiliated with the Apache Software Foundation. Version 0.1.0 is the initial version and is not mature or certified.

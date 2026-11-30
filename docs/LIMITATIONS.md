@@ -4,6 +4,6 @@
 
 Documented production capacity limits constrain network size. Experimental Mechanism A is excluded from production target.
 
-Historical host validation PASS; hardware PARTIAL; scientific outcome conditionally positive for a specific production mechanism.
+Retained host records report PASS and hardware evidence is partial. A workload-specific positive result applies to one experimental mechanism.
 
 Capacities, timing, and supported parameters are configuration-specific. See the [contract](CONTRACT.md) and [research summary](RESEARCH_SUMMARY.md).
