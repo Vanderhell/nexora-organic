@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0
 cmake_minimum_required(VERSION 3.16)
 project(nexora-organic VERSION 0.1.0 LANGUAGES C)
 
@@ -19,7 +19,7 @@ add_library(nexora_organic
 )
 add_library(nexora::organic ALIAS nexora_organic)
 add_library(son ALIAS nexora_organic)
-set_target_properties(nexora_organic PROPERTIES EXPORT_NAME organic INTERFACE_NEXORA_LICENSE "Apache-2.0")
+set_target_properties(nexora_organic PROPERTIES EXPORT_NAME organic INTERFACE_NEXORA_LICENSE "LicenseRef-NEXORA-Evaluation-1.0")
 target_include_directories(nexora_organic
   PUBLIC
     $<BUILD_INTERFACE:${CMAKE_CURRENT_SOURCE_DIR}/include>
@@ -99,6 +99,12 @@ write_basic_package_version_file(
   VERSION ${PROJECT_VERSION}
   COMPATIBILITY SameMajorVersion
 )
+install(FILES
+  LICENSE
+  NOTICE
+  DESTINATION ${CMAKE_INSTALL_DATADIR}/licenses/${PROJECT_NAME}
+)
+
 install(FILES
   ${CMAKE_CURRENT_BINARY_DIR}/nexora-organicConfig.cmake
   ${CMAKE_CURRENT_BINARY_DIR}/nexora-organicConfigVersion.cmake

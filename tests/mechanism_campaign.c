@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #define main son_original_campaign_main
 #include "scientific_campaign.c"
 #undef main

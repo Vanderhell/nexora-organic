@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 /* Synthetic two-community binary network; no experimental Mechanism A used. */
 #include "self_organizing_network.h"
 #include <stdint.h>
@@ -7,7 +8,7 @@
 int main(void) {
     enum { NODES = 4 };
     son_context context = {0};
-    union { max_align_t align; unsigned char bytes[32768]; } arena;
+    union { uint64_t align; unsigned char bytes[32768]; } arena;
     uint32_t candidates[NODES * 4] = {0};
     const son_config config = {NODES, 2u, 1u, 96u, 4u, 3u, 20u, 200u};
     uint8_t drives[NODES] = {0u, 0u, 1u, 1u};

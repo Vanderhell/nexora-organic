@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #include "self_organizing_network.h"
 #include <math.h>
 #include <stdint.h>
@@ -16,7 +17,7 @@
 typedef enum { W_CORRELATED,W_INDEPENDENT,W_PERIODIC,W_SWITCH,W_DECEPTIVE,W_NOISE1,W_NOISE5,W_NOISE20,W_NOISE40,W_RESTRICTED,W_FULL,W_RANDOM_GRAPH,W_DISCONNECTED } workload;
 typedef enum { M_ADAPTIVE,M_STATIC,M_RANDOM,M_FIXED_WEIGHT } strategy;
 typedef struct { uint16_t to; uint8_t w; } link;
-typedef union { max_align_t a; unsigned char b[32768]; } arena_buf;
+typedef union { uint64_t a; unsigned char b[32768]; } arena_buf;
 typedef struct {
  uint8_t state[N],hist[N][8],drivehist[N][8],degree[N],hcount,hhead;
  uint16_t candidates[N]; link edges[N][D];

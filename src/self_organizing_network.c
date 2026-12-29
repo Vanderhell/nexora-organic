@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #include "self_organizing_network.h"
 #include <limits.h>
 #include <string.h>

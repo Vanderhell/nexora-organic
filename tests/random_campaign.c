@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 /* Reproducible independent-oracle campaigns. */
 #include "self_organizing_network.h"
 #include <assert.h>
@@ -5,7 +6,7 @@
 #include <stdio.h>
 #include <string.h>
 const uint32_t son_campaign_seeds[10]={1u,7u,19u,73u,313u,2027u,0x12345678u,0x9abcdef0u,0xdeadbeefu,0x51f15eedu};
-typedef union { max_align_t a; uint8_t b[16000]; } profile_arena;
+typedef union { uint64_t a; uint8_t b[16000]; } profile_arena;
 static uint32_t xr(uint32_t*x){*x^=*x<<13;*x^=*x>>17;*x^=*x<<5;return *x;}
 void son_reference_step(unsigned,unsigned*,const unsigned*,const unsigned*,const unsigned*,const unsigned*,unsigned,unsigned*);
 static unsigned oracle_scc(unsigned n,const unsigned*dst,const unsigned*degree,unsigned d){uint8_t r[128][128]={0};unsigned i,j,k,count=0;for(i=0;i<n;i++){r[i][i]=1;for(j=0;j<degree[i];j++)r[i][dst[i*d+j]]=1;}for(k=0;k<n;k++)for(i=0;i<n;i++)for(j=0;j<n;j++)r[i][j]|=(uint8_t)(r[i][k]&r[k][j]);for(i=0;i<n;i++){for(j=0;j<i;j++)if(r[i][j]&&r[j][i])break;if(j==i)count++;}return count;}

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #include "self_organizing_network.h"
 #include <stdint.h>
 #include <stdio.h>
@@ -9,7 +10,7 @@
 #define ROUNDS 10000u
 static int compare_clock(const void*a,const void*b){clock_t x=*(const clock_t*)a,y=*(const clock_t*)b;return (x>y)-(x<y);}
 static double us(clock_t ticks){return 1000000.0*(double)ticks/CLOCKS_PER_SEC;}
-int main(void){uint32_t candidates[N*4];son_config cfg={N,8,2,32,2,1,1,ROUNDS};son_context c;son_stats stats;uint8_t drives[N];size_t bytes,alignment;union{max_align_t a;uint8_t b[32768];}arena;clock_t samples[ROUNDS],begin,run_end,end;unsigned i,j;clock_t overhead=0;
+int main(void){uint32_t candidates[N*4];son_config cfg={N,8,2,32,2,1,1,ROUNDS};son_context c;son_stats stats;uint8_t drives[N];size_t bytes,alignment;union{uint64_t a;uint8_t b[32768];}arena;clock_t samples[ROUNDS],begin,run_end,end;unsigned i,j;clock_t overhead=0;
 #if defined(__clang__)
  const char*compiler=__clang_version__;
 #elif defined(__GNUC__)

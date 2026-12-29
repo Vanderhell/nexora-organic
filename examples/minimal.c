@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: LicenseRef-NEXORA-Evaluation-1.0 */
 #include "self_organizing_network.h"
 #include <stdint.h>
 #include <stddef.h>
@@ -5,7 +6,7 @@
 
 int main(void) {
     son_context context = {0};
-    union { max_align_t align; unsigned char bytes[32768]; } arena;
+    union { uint64_t align; unsigned char bytes[32768]; } arena;
     const son_config config = {2u, 1u, 1u, 64u, 4u, 3u, 20u, 100u};
     const uint32_t candidates[8] = {2u, 0u, 0u, 0u, 1u, 0u, 0u, 0u};
     const uint8_t drives[2] = {0u, 1u};
